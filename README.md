@@ -1,3 +1,5 @@
+> This example was made for an earlier version of Firedrill and is no longer maintained. Firedrill now tests web apps with AI users: see https://firedrill.run and https://docs.firedrill.run.
+
 # Shopping assistant with Vercel AI SDK, Next.js and SQLite
 
 A Next.js home goods shop with a [Vercel AI SDK](https://ai-sdk.dev/docs/ai-sdk-core/tools-and-tool-calling) assistant. The assistant searches products, checks the cart and suggests available substitutes. The shopper uses visible controls to add items and place a synthetic order. SQLite enforces stock, the stored budget (initially $150) and product revisions independently of model advice.
